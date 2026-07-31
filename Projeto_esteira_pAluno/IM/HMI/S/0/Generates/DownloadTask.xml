@@ -2,18 +2,18 @@
 <DownloadTask>
   <ProjectInfo
     DeviceVersion="17.0.0.0"
-    CreationTime="2026-07-30 13:36:37 (UTC)"
+    CreationTime="2026-07-31 00:05:21 (UTC)"
     Runtime="SMART"
-    RtProjectName="Projeto_esteira_24_07.HMI_1[KTP700 Basic PN]"
-    RtProjectFolderName="Projeto_esteira_24_07.HMI_1[KTP700 Basic PN]"
+    RtProjectName="Projeto_esteira_pAluno.HMI_1[KTP700 Basic PN]"
+    RtProjectFolderName="Projeto_esteira_pAluno.HMI_1[KTP700 Basic PN]"
     DeviceType="KTP700_Basic"
     DisplayOrientation="0"
     RTReleaseNo="17.0.0.0"
     ImageReleaseNo="17.0.0.0"
     RTCV="17.0.0.0"
     PRCV="17.0.0.0"
-    FirmwareFileName=""
-    RuntimeFileName=""
+    FirmwareFileName="KTP700\17.0.0.0\KTP700_V17_00_00_00.fwf"
+    RuntimeFileName="KTP700\17.0.0.0\KTP700_V17_00_00_00.fwf"
     RuntimeAddonFolderName="KTP700" />
   <FullDownload>pdata.srt</FullDownload>
   <FullDownload
